@@ -1,0 +1,21 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b0b10;color:#f4f4f8}
+header{padding:18px 16px 8px;text-align:center;background:radial-gradient(600px 200px at 50% 0,#3b1470,transparent)}
+.logo{font-size:32px;font-weight:900;letter-spacing:2px}.logo span{color:#a855f7}.tag{color:#c4b5fd}
+nav{display:flex;gap:8px;overflow-x:auto;padding:12px;position:sticky;top:0;background:#0b0b10ee;z-index:5}
+nav button{white-space:nowrap}
+button,select,input{background:#1c1c26;color:#fff;border:1px solid #3f3f52;border-radius:12px;padding:11px 14px;font-size:16px}
+button{cursor:pointer}button.primary,nav button.active{background:#7c3aed;border-color:#a855f7;font-weight:700}
+button:active{transform:scale(.98)}main{max-width:980px;margin:auto;padding:8px 14px 30px}
+.card{background:#15151f;border:1px solid #2b2b3d;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 8px 30px #0008}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.big{font-size:42px;font-weight:900}.muted{color:#a1a1b5}.purple{color:#c084fc}
+.bar{height:12px;background:#262635;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#7c3aed,#c084fc)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.row>*{flex:0 1 auto}
+.fretwrap{overflow-x:auto}.fret{display:grid;min-width:760px;gap:4px}.cell{background:#20202e;border:1px solid #34344a;border-radius:8px;padding:9px 2px;text-align:center;font-size:13px;cursor:pointer}
+.cell.root{background:#7c3aed;font-weight:900}.cell.scale{background:#3b1470;border-color:#a855f7}.cell.open{background:#111}
+.needle{height:14px;background:linear-gradient(90deg,#ef4444,#f59e0b 35%,#22c55e 48% 52%,#f59e0b 65%,#ef4444);border-radius:99px;position:relative;margin:18px 0}
+.needle i{position:absolute;top:-7px;width:6px;height:28px;background:#fff;border-radius:3px;left:50%}
+.tab{font-family:ui-monospace,monospace;white-space:pre;overflow-x:auto;background:#0f0f17;padding:14px;border-radius:12px;line-height:1.7}
+.step{display:inline-block;min-width:34px;text-align:center;padding:8px 2px;margin:2px;background:#20202e;border-radius:8px}.step.on{background:#7c3aed;font-weight:900}
+.lesson.done{border-color:#22c55e}.ok{color:#4ade80}.bad{color:#f87171}footer{text-align:center;color:#777;padding:20px;font-size:13px}
+input[type=range]{accent-color:#a855f7;width:220px}label{color:#c9c9d6}
+@media(max-width:600px){.logo{font-size:26px}.big{font-size:34px}button{padding:12px}}
